@@ -1,0 +1,14 @@
+{
+  "name": "khmer-wedding-invite",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "images": "node scripts/make-images.mjs"
+  },
+  "dependencies": { "gsap": "^3.12.5", "lenis": "^1.1.14" },
+  "devDependencies": { "vite": "^5.4.0", "sharp": "^0.33.5" }
+}
